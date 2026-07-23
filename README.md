@@ -66,7 +66,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 🙋‍♂️ Developer
 
-Built with ❤️ by **Your Name** ([GitHub](https://github.com/asyncpranav)).
+Built with ❤️ by **asyncPranav** ([GitHub](https://github.com/asyncpranav)).
 
 - 🐙 GitHub: [github.com/asyncpranav](https://github.com/asyncpranav)
 - 👤 X: [x.com/asyncpranav](https://x.com/asyncpranav)
